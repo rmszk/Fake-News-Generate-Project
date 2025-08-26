@@ -1,7 +1,7 @@
-# **All Project📝 Description Detials with Pseufocode**
+# **All Project📝 Description Detials with Pseudocode**
 
-📰 Fake News Generator
-📌 Overview
+## **📰 Fake News Generator 📌 Overview**
+
 Fake News Generator is a simple Python project that creates random fake news headlines for practice and fun.
 It uses three lists:
 
@@ -13,7 +13,7 @@ Places (Popular locations in Pakistan)
 
 By combining these lists, the program generates unique and humorous fake news sentences.
 
-🛠️ Installation & Usage
+## **🛠️ Installation & Usage**
  1. Clone this repository:
      git clone https://github.com/rmszk/Fake-News-Generator.git
      cd Fake-News-Generator
@@ -22,19 +22,20 @@ By combining these lists, the program generates unique and humorous fake news se
      Python Fake_Headline_generater.py
     
 
-🎯 Example Output
+## **🎯 Example Output**
 Imran Khan secretly opened a tea shop in Karachi.  
 Atif Aslam started dancing in Lahore.  
 Ali Zafar launched a rocket from Islamabad.  
 
-📂 Project Structure
+## **📂 Project Structure**
 Fake-News-Generator/
 │── Fake_Headline_generater.py      # Main script
 │── README.md                       # Documentation
 
-📌 Purpose
+## **📌 Purpose**
 This project is created for educational purposes only and should not be used to spread misinformation.
 It’s just for fun and practice while learning Python. 🎉
+
 
 
  ## Concept                        What it Means in This Project
@@ -48,13 +49,13 @@ It’s just for fun and practice while learning Python. 🎉
 
 ## **Description of the project** 
 ! Step           Description
-step.1     :    Import the [random] module
-step.2     :    Create lists of [Subject,Action,Place] all with Pakistan example
-step.3     :    use [random.choice()] to pick one word from each list
-step.4     :    Combine the words into a Headline using formatting
-step.5     :    Print the headline to the user
-step.6     :    Ask the user if they want another headline
-step.7     :    If yes,repeat; if no,stop the program
+- step.1     :    Import the [random] module
+- step.2     :    Create lists of [Subject,Action,Place] all with Pakistan example
+- step.3     :    use [random.choice()] to pick one word from each list
+- step.4     :    Combine the words into a Headline using formatting
+- step.5     :    Print the headline to the user
+- step.6     :    Ask the user if they want another headline
+- step.7     :    If yes,repeat; if no,stop the program
 
 ## pseudocode of Fake Headline Generater code 
 
