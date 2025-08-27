@@ -15,7 +15,7 @@ By combining these lists, the program generates unique and humorous fake news se
 
 ## **🛠️ Installation & Usage**
  1. Clone this repository:
-     git clone https://github.com/rmszk/Fake-News-Generator.git
+     git clone https://github.com/rmszk/Fake-News-Generate-Project
      cd Fake-News-Generator
 
  2. Run the Python script:
@@ -29,7 +29,9 @@ Ali Zafar launched a rocket from Islamabad.
 
 ## **📂 Project Structure**
 Fake-News-Generator/
+
 │── Fake_Headline_generater.py      # Main script
+
 │── README.md                       # Documentation
 
 ## **📌 Purpose**
